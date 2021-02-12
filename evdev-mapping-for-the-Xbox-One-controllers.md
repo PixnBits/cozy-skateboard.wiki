@@ -1,5 +1,3 @@
-# evdev mapping for the Xbox One controllers
-
 ```
 {
   code: 'BTN_THUMBR',
